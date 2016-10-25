@@ -1,0 +1,14 @@
+Welcome to the sping-boot-build wiki!
+项目框架：spring-boot + mybatis + security
+
+一个用于web服务的快速快速开发框架：
+包含mybatis的model和mapper自动生成配置。
+security权限基础验证
+
+项目介绍
+默认读入路径配置：
+/config/application.properties
+然后，本项目的启动入口：
+com.demo.Application#main
+
+哈哈，spring boot 就是这么简单
